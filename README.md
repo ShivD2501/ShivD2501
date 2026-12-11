@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @ShivD2501
+- 👋 Hi, I’m @Shivanshu
 - 👀 I’m interested in 3D Projects
 - 🌱 I’m currently learning 3D Animation and VFX
 - 💞️ I’m looking to collaborate on ...
